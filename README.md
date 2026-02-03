@@ -52,3 +52,5 @@ npm run dev
 - Created a public storage bucket named `room-images`.
 - Created a `rooms` table with columns such as: `id`, `title`, `location`, `rent_price` (integer), `property_type`, `tenant_preference`, `contact_number`, `description`, `user_id`, `images` (text[]), `created_at`.
 - Added RLS policies so only owners can modify their rows.
+
+Demo Link: https://room-finder-lipika.netlify.app/
